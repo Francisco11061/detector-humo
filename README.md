@@ -14,7 +14,8 @@ imagen y da la alerta cuando lo ve en 2 imágenes seguidas.
   (Pyro-SDIS) que el modelo no vio al entrenar. Están analizados de antemano con las tres
   sensibilidades (`precalcular.py`) para mostrarse al instante.
 - **Lo que sube el usuario:** se analiza en vivo. En el plan gratuito de Render
-  (0,1 CPU) los videos se revisan a 640 px y hasta 60 imágenes (`TAM_VIDEO`, `MAX_CUADROS`).
+  (0,1 CPU) las fotos se revisan a 640 px (`TAM_FOTO`) y los videos a 480 px en 16 imágenes repartidas
+  a lo largo del video (`TAM_VIDEO`, `MAX_CUADROS`). En un plan pagado se pueden subir.
 
 ## Ejecutar en tu computador
 ```

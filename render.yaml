@@ -8,8 +8,10 @@ services:
     healthCheckPath: /
     envVars:
       - key: TAM_VIDEO
-        value: "640"
+        value: "480"
       - key: MAX_CUADROS
-        value: "60"
+        value: "16"
+      - key: TAM_FOTO
+        value: "640"
       - key: GRADIO_ANALYTICS_ENABLED
         value: "False"

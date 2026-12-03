@@ -34,9 +34,9 @@ K_SEGUIDAS = 2          # la alerta se da al ver humo en 2 cuadros seguidos
 TAM_EJEMPLOS = 1280     # resolución de análisis de los ejemplos (igual que el prototipo local)
 
 # En el servidor gratuito (0,1 CPU) lo subido se revisa con menos detalle para que responda.
-TAM_FOTO = int(os.environ.get("TAM_FOTO", 1280))
-TAM_VIDEO = int(os.environ.get("TAM_VIDEO", 640))
-MAX_CUADROS = int(os.environ.get("MAX_CUADROS", 60))
+TAM_FOTO = int(os.environ.get("TAM_FOTO", 640))
+TAM_VIDEO = int(os.environ.get("TAM_VIDEO", 480))
+MAX_CUADROS = int(os.environ.get("MAX_CUADROS", 16))
 
 SENSIBILIDAD = {"Alta": 0.25, "Media": 0.40, "Baja": 0.55}
 ESPERADO = ["Incendio", "Sin incendio", "No lo sé"]
@@ -140,6 +140,8 @@ def analizar_video(detector, ruta, umbral, tam, max_cuadros, salida, minutos=Non
     fps = cap.get(cv2.CAP_PROP_FPS) or 25
     total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 0
     paso = max(1, int(round(fps / CUADROS_POR_SEG)))
+    if total and total // paso > max_cuadros:   # repartir las imágenes a lo largo de todo el video
+        paso = -(-total // max_cuadros)
     fps_salida = max(1, int(round(fps / paso)))
     a_revisar = min(max_cuadros, max(1, total // paso)) if total else max_cuadros
     escritor = None
@@ -224,7 +226,7 @@ def tarjeta(estado, esperado):
             seg = f"{estado['segundos']:.1f}".replace(".", ",")
             extra = f"<div class='pie'>Revisó {estado['n']} imágenes en {seg} segundos."
             if estado.get("cortado"):
-                extra += f" En esta versión web se revisan hasta {MAX_CUADROS} imágenes por video."
+                extra += f" En esta versión web se revisan hasta {MAX_CUADROS} imágenes repartidas en el video."
             extra += "</div>"
 
     dijo = "Incendio" if estado["alerta"] else "Sin incendio"
@@ -317,6 +319,13 @@ footer { display:none !important; }
 .leyenda i:first-child { margin-left:0; }
 .leyenda i.h { background:#EB2E2A; } .leyenda i.n { background:#DADADA; }
 
+@media (max-width: 820px) {
+  .encabezado { flex-direction:column-reverse; align-items:flex-start; gap:12px; }
+  .encabezado img { height:32px; }
+  .encabezado h1 { font-size:28px; }
+  .tarjeta .veredicto { font-size:28px; }
+  .pasos div { min-width:100%; }
+}
 .creditos { text-align:center; font-size:12px; color:#8A8A8A; border-top:1px solid #E3E3E3; padding-top:10px; margin-top:8px; }
 """
 
@@ -446,8 +455,9 @@ def crear_app():
                                 "que toman una foto por minuto: el video avanza unos 2 minutos por segundo. "
                                 "«Nubes» junta fotos de cámaras de Francia.</p>", padding=False)
                         v_in = gr.Video(label="…o sube tu propio video (MP4)", sources=["upload"], height=250)
-                        gr.HTML(f"<p class='nota'>Versión web: los videos subidos se revisan hasta {MAX_CUADROS} imágenes, "
-                                "a menor resolución que los ejemplos. Un clip corto (10 a 20 segundos) responde mejor.</p>",
+                        gr.HTML(f"<p class='nota'>Versión web gratuita: los videos subidos se revisan en {MAX_CUADROS} imágenes "
+                                "repartidas a lo largo del video y a menor resolución que los ejemplos, así que el humo "
+                                "lejano o pequeño puede pasar inadvertido. Tarda cerca de un minuto.</p>",
                                 padding=False)
                         v_esp = gr.Radio(ESPERADO, value="No lo sé", label="¿Qué muestra el video?",
                                          info="Sirve para saber si la IA acertó.")
@@ -490,6 +500,8 @@ def crear_app():
                                              show_label=False, columns=4, height=262,
                                              allow_preview=False, object_fit="cover", buttons=[])
                         f_in = gr.Image(type="filepath", label="…o sube tu propia foto", sources=["upload"], height=280)
+                        gr.HTML("<p class='nota'>Versión web gratuita: las fotos subidas se revisan a menor resolución que los "
+                                "ejemplos y tardan unos segundos.</p>", padding=False)
                         f_esp = gr.Radio(ESPERADO, value="No lo sé", label="¿Qué muestra la foto?",
                                          info="Sirve para saber si la IA acertó.")
                         with gr.Accordion("Ajustes", open=False):
