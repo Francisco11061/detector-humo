@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: detector-humo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /
+    envVars:
+      - key: TAM_VIDEO
+        value: "640"
+      - key: MAX_CUADROS
+        value: "60"
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"

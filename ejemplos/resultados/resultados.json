@@ -1,0 +1,1507 @@
+{
+ "incendio_1": {
+  "Alta": {
+   "archivo": "incendio_1_alta.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 5.0,
+    "min_real": 2,
+    "n": 29,
+    "segundos": 12.891672134399414,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Media": {
+   "archivo": "incendio_1_media.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 5.0,
+    "min_real": 2,
+    "n": 29,
+    "segundos": 11.427338600158691,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Baja": {
+   "archivo": "incendio_1_baja.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 5.0,
+    "min_real": 2,
+    "n": 29,
+    "segundos": 12.480679750442505,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  }
+ },
+ "incendio_2": {
+  "Alta": {
+   "archivo": "incendio_2_alta.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 4.5,
+    "min_real": 1,
+    "n": 29,
+    "segundos": 11.81157112121582,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Media": {
+   "archivo": "incendio_2_media.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 4.5,
+    "min_real": 1,
+    "n": 29,
+    "segundos": 12.50589895248413,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Baja": {
+   "archivo": "incendio_2_baja.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 4.5,
+    "min_real": 1,
+    "n": 29,
+    "segundos": 13.051990270614624,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  }
+ },
+ "incendio_3": {
+  "Alta": {
+   "archivo": "incendio_3_alta.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 7.0,
+    "min_real": 6,
+    "n": 29,
+    "segundos": 11.297763586044312,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Media": {
+   "archivo": "incendio_3_media.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 29,
+    "segundos": 11.712097883224487,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Baja": {
+   "archivo": "incendio_3_baja.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 29,
+    "segundos": 10.328948497772217,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  }
+ },
+ "sin_humo": {
+  "Alta": {
+   "archivo": "sin_humo_alta.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 29,
+    "segundos": 9.271095514297485,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Media": {
+   "archivo": "sin_humo_media.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 29,
+    "segundos": 9.483710527420044,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  },
+  "Baja": {
+   "archivo": "sin_humo_baja.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 29,
+    "segundos": 10.445162534713745,
+    "tiempos": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     2.5,
+     3.0,
+     3.5,
+     4.0,
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5,
+     7.0,
+     7.5,
+     8.0,
+     8.5,
+     9.0,
+     9.5,
+     10.0,
+     10.5,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.0,
+     13.5,
+     14.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "duracion": 14.5,
+    "cortado": false
+   }
+  }
+ },
+ "nubes": {
+  "Alta": {
+   "archivo": "nubes_alta.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": true,
+    "t_alerta": 12.0,
+    "min_real": null,
+    "n": 30,
+    "segundos": 10.944623231887817,
+    "tiempos": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     15.0,
+     16.0,
+     17.0,
+     18.0,
+     19.0,
+     20.0,
+     21.0,
+     22.0,
+     23.0,
+     24.0,
+     25.0,
+     26.0,
+     27.0,
+     28.0,
+     29.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "duracion": 30.0,
+    "cortado": false
+   }
+  },
+  "Media": {
+   "archivo": "nubes_media.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 30,
+    "segundos": 9.840234279632568,
+    "tiempos": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     15.0,
+     16.0,
+     17.0,
+     18.0,
+     19.0,
+     20.0,
+     21.0,
+     22.0,
+     23.0,
+     24.0,
+     25.0,
+     26.0,
+     27.0,
+     28.0,
+     29.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "duracion": 30.0,
+    "cortado": false
+   }
+  },
+  "Baja": {
+   "archivo": "nubes_baja.mp4",
+   "estado": {
+    "tipo": "video",
+    "alerta": false,
+    "t_alerta": null,
+    "min_real": null,
+    "n": 30,
+    "segundos": 10.484807968139648,
+    "tiempos": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     15.0,
+     16.0,
+     17.0,
+     18.0,
+     19.0,
+     20.0,
+     21.0,
+     22.0,
+     23.0,
+     24.0,
+     25.0,
+     26.0,
+     27.0,
+     28.0,
+     29.0
+    ],
+    "con_humo": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "duracion": 30.0,
+    "cortado": false
+   }
+  }
+ },
+ "f_incendio_1": {
+  "Alta": {
+   "archivo": "f_incendio_1_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_incendio_1_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_incendio_1_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_incendio_2": {
+  "Alta": {
+   "archivo": "f_incendio_2_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_incendio_2_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_incendio_2_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  }
+ },
+ "f_incendio_3": {
+  "Alta": {
+   "archivo": "f_incendio_3_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_incendio_3_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_incendio_3_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_humo_1": {
+  "Alta": {
+   "archivo": "f_humo_1_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_humo_1_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_humo_1_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  }
+ },
+ "f_humo_2": {
+  "Alta": {
+   "archivo": "f_humo_2_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_humo_2_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_humo_2_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  }
+ },
+ "f_humo_3": {
+  "Alta": {
+   "archivo": "f_humo_3_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_humo_3_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_humo_3_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  }
+ },
+ "f_humo_4": {
+  "Alta": {
+   "archivo": "f_humo_4_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_humo_4_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_humo_4_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_humo_5": {
+  "Alta": {
+   "archivo": "f_humo_5_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_humo_5_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_humo_5_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_despejado": {
+  "Alta": {
+   "archivo": "f_despejado_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Media": {
+   "archivo": "f_despejado_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Baja": {
+   "archivo": "f_despejado_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_nublado": {
+  "Alta": {
+   "archivo": "f_nublado_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Media": {
+   "archivo": "f_nublado_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Baja": {
+   "archivo": "f_nublado_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_lluvia": {
+  "Alta": {
+   "archivo": "f_lluvia_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Media": {
+   "archivo": "f_lluvia_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Baja": {
+   "archivo": "f_lluvia_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_neblina": {
+  "Alta": {
+   "archivo": "f_neblina_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Media": {
+   "archivo": "f_neblina_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Baja": {
+   "archivo": "f_neblina_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_amanecer": {
+  "Alta": {
+   "archivo": "f_amanecer_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Media": {
+   "archivo": "f_amanecer_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  },
+  "Baja": {
+   "archivo": "f_amanecer_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": false,
+    "zonas": 0
+   }
+  }
+ },
+ "f_nubes_bajas": {
+  "Alta": {
+   "archivo": "f_nubes_bajas_alta.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Media": {
+   "archivo": "f_nubes_bajas_media.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  },
+  "Baja": {
+   "archivo": "f_nubes_bajas_baja.jpg",
+   "estado": {
+    "tipo": "foto",
+    "alerta": true,
+    "zonas": 1
+   }
+  }
+ }
+}

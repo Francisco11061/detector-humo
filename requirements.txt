@@ -1,0 +1,7 @@
+gradio==6.32.0
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+numpy==2.5.5
+pillow==13.0.0
