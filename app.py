@@ -34,9 +34,9 @@ K_SEGUIDAS = 2          # la alerta se da al ver humo en 2 cuadros seguidos
 TAM_EJEMPLOS = 1280     # resolución de análisis de los ejemplos (igual que el prototipo local)
 
 # En el servidor gratuito (0,1 CPU) lo subido se revisa con menos detalle para que responda.
-TAM_FOTO = int(os.environ.get("TAM_FOTO", 640))
-TAM_VIDEO = int(os.environ.get("TAM_VIDEO", 480))
-MAX_CUADROS = int(os.environ.get("MAX_CUADROS", 16))
+TAM_FOTO = int(os.environ.get("FOTO_TAM", 640))
+TAM_VIDEO = int(os.environ.get("VIDEO_TAM", 480))
+MAX_CUADROS = int(os.environ.get("VIDEO_IMAGENES", 16))
 
 SENSIBILIDAD = {"Alta": 0.25, "Media": 0.40, "Baja": 0.55}
 ESPERADO = ["Incendio", "Sin incendio", "No lo sé"]

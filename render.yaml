@@ -7,11 +7,11 @@ services:
     startCommand: python app.py
     healthCheckPath: /
     envVars:
-      - key: TAM_VIDEO
+      - key: VIDEO_TAM
         value: "480"
-      - key: MAX_CUADROS
+      - key: VIDEO_IMAGENES
         value: "16"
-      - key: TAM_FOTO
+      - key: FOTO_TAM
         value: "640"
       - key: GRADIO_ANALYTICS_ENABLED
         value: "False"
